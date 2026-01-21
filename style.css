@@ -1,0 +1,168 @@
+:root {
+    --primary-color: orange;
+
+}
+
+.pacifico-regular {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+main {
+    margin-left: 5%;
+    margin-right: 5%;
+
+}
+
+/* header section start */
+header {
+    height: 10vh;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+h3,
+h2 {
+    color: var(--primary-color);
+}
+
+header ul {
+    display: flex;
+    gap: 10%;
+
+    list-style: none;
+}
+
+header ul li a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+/* header section end */
+
+#Home {
+    margin-top: 5%;
+    justify-content: space-around;
+    align-items: center;
+    height: 80vh;
+    justify-items: center;
+    background-color: grey;
+
+}
+
+#Home article {
+    width: 70%;
+    font-size: x-large;
+}
+
+#hero {
+    z-index: 2;
+    font-size: xxx-large;
+    font-weight: bolder;
+
+}
+
+#cv {
+    justify-self: center;
+    color: var(--primary-color);
+    margin-top: 5%;
+    margin-bottom: 5%;
+
+}
+
+hr {
+    text-align: center;
+    width: 10%;
+}
+
+/* home section end */
+
+
+/* education section start */
+
+#Education {
+    display: flex;
+    margin-bottom: 10%;
+}
+
+#Education img {
+    width: 50%;
+}
+
+
+/* Services section start */
+#Services article {
+    display: flex;
+    gap: 10%;
+    margin-bottom: 10%;
+}
+
+
+#Services article .card {
+    background-color: rgb(223, 219, 219);
+    border: 2px none gray;
+    padding: 2%;
+    width: 30%;
+}
+
+/* Services section end */
+
+/* Contact section start */
+
+#Contact {
+    margin-top: 15%;
+    justify-content: space-between;
+    align-items: center;
+    height: 80vh;
+    justify-items: center;
+    display: flex;
+    gap: 10%;
+}
+
+#Contact fieldset {
+
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+}
+
+#Contact .card img {
+    width: 5%;
+}
+
+/* footer section start */
+footer {
+    height: 10%;
+    background-color: rgb(66, 66, 66);
+    justify-items: center;
+}
+
+footer p {
+    color: white;
+
+}
+
+.socialMedia {
+    gap: 1px;
+    display: flex;
+    width: 50%;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.socialMedia li img {
+    width: 20px;
+
+
+}
+
+.socialMedia li {
+
+    list-style: none;
+
+}
